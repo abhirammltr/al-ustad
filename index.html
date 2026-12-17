@@ -25,7 +25,9 @@
     <link rel="canonical" href="https://alustadhotel.in/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com">
     <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="preload" as="image" href="assets/best-sea-food-restaurant-in-trivandrum-banner.webp">
 
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
@@ -92,6 +94,55 @@
           ]
         }
     </script>
+
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What makes Al-Ustad Hotel one of the best seafood restaurants in Thiruvananthapuram?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Al-Ustad Hotel sources its fish, crab, and squid fresh from Vizhinjam Harbour every morning and prepares them using traditional Kerala spices, offering signature dishes like Avoli Fry, Crab Roast, and Avoli Ilayil Pollichathu."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where is Al-Ustad Hotel located near Vizhinjam?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Al-Ustad Hotel is on Vizhinjam Harbour Road, Mathipuram, Sea View, Vizhinjam, Thiruvananthapuram, Kerala 695521 — near the Muhyiddin Juma Masjid, a short drive from Vizhinjam Harbour and Kovalam."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are Al-Ustad Hotel's opening hours?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Al-Ustad Hotel is open Saturday to Thursday from 12:00 PM to 1:00 AM, and on Friday from 2:00 PM to 1:00 AM."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What seafood dishes is Al-Ustad Hotel known for?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Popular dishes include Avoli (Pomfret) Fry, spicy Crab Fry, Avoli Ilayil Pollichathu wrapped in banana leaf, grilled daily-catch fish, Squid (Kanava) Roast, and Grouper (Hamour) Fry."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I contact or book a table at Al-Ustad Hotel?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can call Al-Ustad Hotel at +91 81297 68798 to ask about bookings or get directions to the restaurant in Vizhinjam, Thiruvananthapuram."
+              }
+            }
+          ]
+        }
+    </script>
 </head>
 <body
     class="bg-brand-sand text-gray-800 font-sans antialiased selection:bg-brand-gold selection:text-white overflow-x-hidden">
@@ -101,6 +152,7 @@
             <div class="flex justify-between items-center h-20">
                 <div class="flex-shrink-0 flex items-center gap-3">
                     <img src="assets/best-sea-food-restaurant-in-trivandrum-logo.webp" alt="Al Ustad Hotel Logo"
+                        width="240" height="214"
                         class="w-12 h-12 object-contain hover:rotate-12 transition-transform duration-500">
                     <div class="flex flex-col">
                         <span class="text-xl font-serif font-extrabold text-brand-navy leading-none">Al-Ustad
@@ -113,6 +165,7 @@
                     <a href="#home" class="text-gray-600 hover:text-brand-blue font-medium transition">Home</a>
                     <a href="#about" class="text-gray-600 hover:text-brand-blue font-medium transition">Our Story</a>
                     <a href="#menu" class="text-gray-600 hover:text-brand-blue font-medium transition">Fresh Menu</a>
+                    <a href="#faq" class="text-gray-600 hover:text-brand-blue font-medium transition">FAQ</a>
                     <a href="#location"
                         class="bg-brand-blue text-white px-5 py-2 rounded-full hover:bg-blue-700 shadow-md font-medium transition transform hover:-translate-y-0.5">Find
                         Us</a>
@@ -158,6 +211,7 @@
                 <div class="md:w-1/2" data-aos="fade-right" data-aos-duration="1000">
                     <div class="relative rounded-2xl overflow-hidden shadow-2xl">
                         <img src="assets/best-sea-food-restaurant-in-trivandrum-about.webp" alt="Fresh Kerala Fish Fry"
+                            width="1200" height="655" loading="lazy" decoding="async"
                             class="w-full h-[500px] object-cover hover:scale-105 transition duration-700">
                         <div class="absolute bottom-0 left-0 bg-brand-navy/90 backdrop-blur-sm text-white p-6 w-full">
                             <p class="font-serif text-xl italic">"Sourced daily from the Vizhinjam Harbor."</p>
@@ -165,9 +219,9 @@
                     </div>
                 </div>
                 <div class="md:w-1/2" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
-                    <h2 class="text-sm font-bold text-brand-blue tracking-widest uppercase mb-3">Our Story</h2>
-                    <h3 class="text-4xl font-serif font-bold text-brand-navy mb-6 leading-tight">Authentic Coastal
-                        Flavors, Crafted with Passion.</h3>
+                    <p class="text-sm font-bold text-brand-blue tracking-widest uppercase mb-3">Our Story</p>
+                    <h2 class="text-4xl font-serif font-bold text-brand-navy mb-6 leading-tight">Authentic Coastal
+                        Flavors, Crafted with Passion.</h2>
                     <p class="text-lg text-gray-600 leading-relaxed mb-6">
                         Located in the heart of the historic coastal town, <strong>Al-Ustad Hotel</strong> is
                         recognized as the top destination for seafood lovers in Trivandrum. We pride ourselves on
@@ -185,8 +239,8 @@
     <section id="menu" class="py-24 bg-brand-sand">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16" data-aos="fade-up">
-                <h2 class="text-sm font-bold text-brand-blue tracking-widest uppercase mb-3">Freshly Prepared</h2>
-                <h3 class="text-4xl font-serif font-bold text-brand-navy">Our Signature Menu</h3>
+                <p class="text-sm font-bold text-brand-blue tracking-widest uppercase mb-3">Freshly Prepared</p>
+                <h2 class="text-4xl font-serif font-bold text-brand-navy">Our Signature Menu</h2>
                 <div class="w-24 h-1 bg-brand-gold mx-auto mt-6 rounded-full"></div>
             </div>
 
@@ -196,10 +250,11 @@
                     data-aos="fade-up" data-aos-delay="100">
                     <div class="relative h-64 overflow-hidden">
                         <img src="assets/best-sea-food-restaurant-in-trivandrum-aavoli.webp" alt="Avoli Fry Vizhinjam"
+                            width="700" height="799" loading="lazy" decoding="async"
                             class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
                     </div>
                     <div class="p-8">
-                        <h4 class="text-2xl font-serif font-bold text-brand-navy mb-2">Avoli Fry</h4>
+                        <h3 class="text-2xl font-serif font-bold text-brand-navy mb-2">Avoli Fry</h3>
                         <p class="text-gray-600">Fresh Pomfret marinated in traditional spices and shallow-fried to a
                             golden crisp.</p>
                     </div>
@@ -209,13 +264,14 @@
                     data-aos="fade-up" data-aos-delay="200">
                     <div class="relative h-64 overflow-hidden">
                         <img src="assets/best-sea-food-restaurant-in-trivandrum-crab.webp" alt="Best Crab Fry Trivandrum"
+                            width="700" height="802" loading="lazy" decoding="async"
                             class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
                         <div
                             class="absolute top-4 right-4 bg-brand-gold text-brand-navy font-bold px-3 py-1 rounded-full text-xs uppercase">
                             Highly Recommended</div>
                     </div>
                     <div class="p-8">
-                        <h4 class="text-2xl font-serif font-bold text-brand-navy mb-2">Crab Fry (ഞണ്ട്)</h4>
+                        <h3 class="text-2xl font-serif font-bold text-brand-navy mb-2">Crab Fry (ഞണ്ട്)</h3>
                         <p class="text-gray-600">Spicy, peppery, and loaded with coastal flavors. A true Al Ustad
                             specialty.</p>
                     </div>
@@ -226,10 +282,11 @@
                     <div class="relative h-64 overflow-hidden">
                         <img src="assets/best-sea-food-restaurant-in-trivandrum-aavoli-pollichath.webp"
                             alt="Avoli Ilayil Pollichath"
+                            width="700" height="805" loading="lazy" decoding="async"
                             class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
                     </div>
                     <div class="p-8">
-                        <h4 class="text-2xl font-serif font-bold text-brand-navy mb-2">Avoli Ilayil Pollichath</h4>
+                        <h3 class="text-2xl font-serif font-bold text-brand-navy mb-2">Avoli Ilayil Pollichath</h3>
                         <p class="text-gray-600">Pomfret wrapped in banana leaves with a thick, tangy masala and
                             slow-cooked.</p>
                     </div>
@@ -240,10 +297,11 @@
                     <div class="relative h-64 overflow-hidden">
                         <img src="assets/best-sea-food-restaurant-in-trivandrum-grill.webp"
                             alt="Healthy Grilled Fish Vizhinjam"
+                            width="700" height="810" loading="lazy" decoding="async"
                             class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
                     </div>
                     <div class="p-8">
-                        <h4 class="text-2xl font-serif font-bold text-brand-navy mb-2">Signature Grilled Fish</h4>
+                        <h3 class="text-2xl font-serif font-bold text-brand-navy mb-2">Signature Grilled Fish</h3>
                         <p class="text-gray-600">The daily catch grilled over an open flame with green chili and garlic
                             marinade.</p>
                     </div>
@@ -253,10 +311,11 @@
                     data-aos="fade-up" data-aos-delay="200">
                     <div class="relative h-64 overflow-hidden">
                         <img src="assets/best-sea-food-restaurant-in-trivandrum-squid.webp" alt="Squid Roast Kanava"
+                            width="700" height="749" loading="lazy" decoding="async"
                             class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
                     </div>
                     <div class="p-8">
-                        <h4 class="text-2xl font-serif font-bold text-brand-navy mb-2">Squid (കണവ) Roast</h4>
+                        <h3 class="text-2xl font-serif font-bold text-brand-navy mb-2">Squid (കണവ) Roast</h3>
                         <p class="text-gray-600">Tender squid rings tossed in a fiery masala of shallots, curry leaves,
                             and black pepper.</p>
                     </div>
@@ -267,10 +326,11 @@
                     <div class="relative h-64 overflow-hidden">
                         <img src="assets/best-sea-food-restaurant-in-trivandrum-hamour.webp"
                             alt="Grouper Fish Fry Kalava"
+                            width="700" height="875" loading="lazy" decoding="async"
                             class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
                     </div>
                     <div class="p-8">
-                        <h4 class="text-2xl font-serif font-bold text-brand-navy mb-2">Grouper (ഹമൂർ) Fry</h4>
+                        <h3 class="text-2xl font-serif font-bold text-brand-navy mb-2">Grouper (ഹമൂർ) Fry</h3>
                         <p class="text-gray-600">Flaky and juicey Grouper fish fried with a robust Kerala spice
                             crust.</p>
                     </div>
@@ -354,6 +414,57 @@
                         class="absolute inset-0 w-full h-full border-0" allowfullscreen="" loading="lazy"
                         referrerpolicy="no-referrer-when-downgrade">
                     </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-24 bg-brand-sand">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <p class="text-sm font-bold text-brand-blue tracking-widest uppercase mb-3">Good to Know</p>
+                <h2 class="text-4xl font-serif font-bold text-brand-navy">Frequently Asked Questions</h2>
+                <div class="w-24 h-1 bg-brand-gold mx-auto mt-6 rounded-full"></div>
+            </div>
+
+            <div class="space-y-6">
+                <div class="bg-white rounded-2xl shadow-sm p-8" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-xl font-serif font-bold text-brand-navy mb-2">What makes Al-Ustad Hotel one of
+                        the best seafood restaurants in Thiruvananthapuram?</h3>
+                    <p class="text-gray-600 leading-relaxed">We source our fish, crab, and squid fresh from Vizhinjam
+                        Harbour every morning and prepare them with traditional Kerala spices — signature dishes
+                        include Avoli Fry, Crab Roast, and Avoli Ilayil Pollichathu.</p>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm p-8" data-aos="fade-up" data-aos-delay="150">
+                    <h3 class="text-xl font-serif font-bold text-brand-navy mb-2">Where is Al-Ustad Hotel located
+                        near Vizhinjam?</h3>
+                    <p class="text-gray-600 leading-relaxed">We're on Vizhinjam Harbour Road, Mathipuram, Sea View,
+                        Vizhinjam, Thiruvananthapuram, Kerala 695521 — near the Muhyiddin Juma Masjid, a short drive
+                        from Vizhinjam Harbour and Kovalam.</p>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm p-8" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-xl font-serif font-bold text-brand-navy mb-2">What are Al-Ustad Hotel's opening
+                        hours?</h3>
+                    <p class="text-gray-600 leading-relaxed">Saturday to Thursday: 12:00 PM – 1:00 AM. Friday: 2:00
+                        PM – 1:00 AM.</p>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm p-8" data-aos="fade-up" data-aos-delay="250">
+                    <h3 class="text-xl font-serif font-bold text-brand-navy mb-2">What seafood dishes is Al-Ustad
+                        Hotel known for?</h3>
+                    <p class="text-gray-600 leading-relaxed">Avoli (Pomfret) Fry, spicy Crab Fry, Avoli Ilayil
+                        Pollichathu wrapped in banana leaf, grilled daily-catch fish, Squid (Kanava) Roast, and
+                        Grouper (Hamour) Fry.</p>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm p-8" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="text-xl font-serif font-bold text-brand-navy mb-2">How can I contact or book a table
+                        at Al-Ustad Hotel?</h3>
+                    <p class="text-gray-600 leading-relaxed">Call us at <a href="tel:+918129768798"
+                            class="text-brand-blue hover:underline font-medium">+91 81297 68798</a> for bookings or
+                        directions.</p>
                 </div>
             </div>
         </div>
