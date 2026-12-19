@@ -4,15 +4,15 @@
   
   <url>
     <loc>https://alustadhotel.in/</loc>
-    <lastmod>2026-03-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    
+
     <image:image>
       <image:loc>https://alustadhotel.in/assets/best-sea-food-restaurant-in-trivandrum-banner.webp</image:loc>
       <image:caption>The Best Seafood Experience in Trivandrum - Al-Ustad Hotel</image:caption>
     </image:image>
-    
+
     <image:image>
       <image:loc>https://alustadhotel.in/assets/best-sea-food-restaurant-in-trivandrum-about.webp</image:loc>
       <image:caption>Authentic Kerala Fish Fry at Al-Ustad Hotel Vizhinjam</image:caption>
@@ -36,6 +36,16 @@
     <image:image>
       <image:loc>https://alustadhotel.in/assets/best-sea-food-restaurant-in-trivandrum-squid.webp</image:loc>
       <image:caption>Spicy Squid Roast (Kanava) - Al-Ustad Special</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://alustadhotel.in/assets/best-sea-food-restaurant-in-trivandrum-grill.webp</image:loc>
+      <image:caption>Signature Grilled Fish - Al-Ustad Hotel Vizhinjam</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://alustadhotel.in/assets/best-sea-food-restaurant-in-trivandrum-hamour.webp</image:loc>
+      <image:caption>Grouper (Hamour) Fry at Al-Ustad Hotel</image:caption>
     </image:image>
 
   </url>
