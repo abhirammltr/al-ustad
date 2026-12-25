@@ -59,9 +59,39 @@
 
   <url>
     <loc>https://alustadhotel.in/blog/kerala-seafood-dishes-guide.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+
+    <image:image>
+      <image:loc>https://alustadhotel.in/assets/best-sea-food-restaurant-in-trivandrum-aavoli.webp</image:loc>
+      <image:caption>Fresh Avoli Fry - Signature Dish of Al-Ustad Hotel</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://alustadhotel.in/assets/best-sea-food-restaurant-in-trivandrum-aavoli-pollichath.webp</image:loc>
+      <image:caption>Traditional Avoli Ilayil Pollichath wrapped in banana leaves</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://alustadhotel.in/assets/best-sea-food-restaurant-in-trivandrum-crab.webp</image:loc>
+      <image:caption>Spicy Kerala Crab Fry at Vizhinjam Harbor</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://alustadhotel.in/assets/best-sea-food-restaurant-in-trivandrum-squid.webp</image:loc>
+      <image:caption>Spicy Squid Roast (Kanava) - Al-Ustad Special</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://alustadhotel.in/assets/best-sea-food-restaurant-in-trivandrum-hamour.webp</image:loc>
+      <image:caption>Grouper (Hamour) Fry at Al-Ustad Hotel</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://alustadhotel.in/assets/best-sea-food-restaurant-in-trivandrum-grill.webp</image:loc>
+      <image:caption>Signature Grilled Fish - Al-Ustad Hotel Vizhinjam</image:caption>
+    </image:image>
   </url>
 
   <url>
@@ -69,5 +99,15 @@
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+
+    <image:image>
+      <image:loc>https://alustadhotel.in/assets/best-sea-food-restaurant-in-trivandrum-banner.webp</image:loc>
+      <image:caption>The Best Seafood Experience in Trivandrum - Al-Ustad Hotel</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://alustadhotel.in/assets/best-sea-food-restaurant-in-trivandrum-about.webp</image:loc>
+      <image:caption>Authentic Kerala Fish Fry at Al-Ustad Hotel Vizhinjam</image:caption>
+    </image:image>
   </url>
 </urlset>
