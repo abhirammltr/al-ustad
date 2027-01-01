@@ -195,8 +195,26 @@
                         class="bg-brand-blue text-white px-5 py-2 rounded-full hover:bg-blue-700 shadow-md font-medium transition transform hover:-translate-y-0.5">Find
                         Us</a>
                 </nav>
+                <button id="mobile-menu-button" type="button"
+                    class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-brand-navy hover:text-brand-blue focus:outline-none focus:ring-2 focus:ring-brand-blue"
+                    aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
             </div>
         </div>
+        <nav id="mobile-menu" class="hidden md:hidden border-t border-gray-100 bg-white/95">
+            <div class="px-4 py-3 flex flex-col space-y-1">
+                <a href="#home" class="block py-2 text-gray-700 hover:text-brand-blue font-medium">Home</a>
+                <a href="#about" class="block py-2 text-gray-700 hover:text-brand-blue font-medium">Our Story</a>
+                <a href="#menu" class="block py-2 text-gray-700 hover:text-brand-blue font-medium">Fresh Menu</a>
+                <a href="#faq" class="block py-2 text-gray-700 hover:text-brand-blue font-medium">FAQ</a>
+                <a href="blog/index.html" class="block py-2 text-gray-700 hover:text-brand-blue font-medium">Blog</a>
+                <a href="#location" class="block py-2 text-brand-blue font-semibold">Find Us</a>
+            </div>
+        </nav>
     </header>
 
     <section id="home" class="relative pt-20 pb-32 flex items-center min-h-[90vh] bg-cover bg-center bg-no-repeat"
@@ -540,6 +558,24 @@
             offset: 50, // Offset (in px) from the original trigger point
             easing: 'ease-out-cubic', // Default easing for AOS animations
         });
+
+        // Phone menu: the desktop nav is hidden below the md breakpoint, so this button shows the same links
+        (function () {
+            var button = document.getElementById('mobile-menu-button');
+            var menu = document.getElementById('mobile-menu');
+            if (!button || !menu) return;
+            function setOpen(open) {
+                menu.classList.toggle('hidden', !open);
+                button.setAttribute('aria-expanded', open ? 'true' : 'false');
+                button.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+            }
+            button.addEventListener('click', function () {
+                setOpen(menu.classList.contains('hidden'));
+            });
+            menu.querySelectorAll('a').forEach(function (link) {
+                link.addEventListener('click', function () { setOpen(false); });
+            });
+        })();
     </script>
 </body>
 
